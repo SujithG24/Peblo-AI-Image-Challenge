@@ -1,1 +1,1 @@
-# Peblo-AI-Image-Challenge-Gulmohar-Gang
+# Peblo-AI-Image-Challenge
